@@ -1,0 +1,6 @@
+{
+  "name": "QazaqCraft 3D — Воксельдік Әлем",
+  "description": "3D воксельдік ойын: орман, жер асты және ғарыш биомдары, рудалар, крафт, саудагерлер, мобтар, босстар және скиндер.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
